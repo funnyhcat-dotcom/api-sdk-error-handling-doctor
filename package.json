@@ -1,0 +1,19 @@
+{
+  "name": "api-sdk-error-handling-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for API SDK error handling documentation quality.",
+  "type": "module",
+  "bin": { "api-sdk-error-handling-doctor": "bin/api-sdk-error-handling-doctor.js" },
+  "scripts": {
+    "check": "node --test && node bin/api-sdk-error-handling-doctor.js examples/good.md --min-score 90 && node bin/api-sdk-error-handling-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": ["api", "sdk", "errors", "exceptions", "developer-experience", "documentation", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin/", "src/", "examples/", "docs/", "assets/", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/api-sdk-error-handling-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/api-sdk-error-handling-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-sdk-error-handling-doctor#readme"
+}
